@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Private offline daily rhythm, sleep log, study revision scheduler, and wellbeing tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

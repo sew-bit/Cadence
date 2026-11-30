@@ -1,0 +1,116 @@
+{
+  "systems": [
+    {
+      "name": "Cardiovascular",
+      "order": 1,
+      "topics": [
+        { "name": "Rheumatic Heart Disease & Valvular Disease", "tier": "A", "notes": "Echo criteria, AF anticoagulation, IE prophylaxis, mitral stenosis vs regurgitation" },
+        { "name": "Heart Failure (HFrEF & HFpEF)", "tier": "A", "notes": "GDMT pillars, acute pulmonary edema management, NYHA classification" },
+        { "name": "Acute Coronary Syndromes & IHD", "tier": "A", "notes": "STEMI vs NSTEMI localization, reperfusion timelines, secondary prevention" },
+        { "name": "Hypertension & Hypertensive Emergencies", "tier": "A", "notes": "End-organ damage, target BP lowering rates, secondary causes" },
+        { "name": "Infective Endocarditis", "tier": "A", "notes": "Modified Duke criteria, empiric regimens, surgical indications" },
+        { "name": "Arrhythmias & Heart Block", "tier": "B", "notes": "AF rate vs rhythm, SVT, VT/VF, Mobitz I vs II, complete heart block" },
+        { "name": "Pericardial Disease & Tamponade", "tier": "B", "notes": "Beck triad, pulsus paradoxus, viral vs tuberculous pericarditis" },
+        { "name": "Cardiomyopathies & Myocarditis", "tier": "C", "notes": "DCM, HCM, restrictive cardiomyopathy, peripartum cardiomyopathy" }
+      ]
+    },
+    {
+      "name": "Respiratory",
+      "order": 2,
+      "topics": [
+        { "name": "Pulmonary & Extrapulmonary Tuberculosis", "tier": "A", "notes": "National TB guidelines, GeneXpert, MDR-TB regimens, IRIS, steroid indications" },
+        { "name": "Community & Hospital-Acquired Pneumonia", "tier": "A", "notes": "CURB-65, empiric antibiotic coverage, parapneumonic effusion vs empyema" },
+        { "name": "Bronchial Asthma & Status Asthmaticus", "tier": "A", "notes": "GINA stepwise therapy, acute severe asthma red flags" },
+        { "name": "COPD & Acute Exacerbations", "tier": "A", "notes": "GOLD staging, controlled O2 therapy, NIV criteria" },
+        { "name": "Pleural Effusion & Pneumothorax", "tier": "A", "notes": "Light's criteria, ADA for TB pleurisy, chest tube indications" },
+        { "name": "Pulmonary Embolism & DVT", "tier": "B", "notes": "Wells score, D-dimer, CTPA, massive vs submassive PE management" },
+        { "name": "Interstitial Lung Disease & Bronchiectasis", "tier": "C", "notes": "HRCT patterns, post-TB bronchiectasis, occupational exposures" }
+      ]
+    },
+    {
+      "name": "Gastroenterology & Hepatology",
+      "order": 3,
+      "topics": [
+        { "name": "Chronic Liver Disease & Portal Hypertension", "tier": "A", "notes": "Child-Pugh, MELD, ascites/SBP, hepatic encephalopathy, HRS" },
+        { "name": "Upper & Lower GI Bleeding", "tier": "A", "notes": "Resuscitation, Rockall/Glasgow-Blatchford, variceal vs ulcer management" },
+        { "name": "Viral Hepatitis (HBV, HCV, HAV, HEV)", "tier": "A", "notes": "Serology interpretation, HBV treatment criteria, HCC surveillance" },
+        { "name": "Peptic Ulcer Disease & H. pylori", "tier": "B", "notes": "Eradication regimens, alarm symptoms, NSAID gastropathy" },
+        { "name": "Acute & Chronic Pancreatitis", "tier": "B", "notes": "Revised Atlanta criteria, aggressive early fluid nuance, complications" },
+        { "name": "Inflammatory Bowel Disease & Chronic Diarrhea", "tier": "B", "notes": "UC vs Crohn's, intestinal TB differentiation, malabsorption" },
+        { "name": "Liver Abscess & Biliary Tract Disease", "tier": "C", "notes": "Amebic vs pyogenic abscess, acute cholangitis Charcot/Reynolds" }
+      ]
+    },
+    {
+      "name": "Renal",
+      "order": 4,
+      "topics": [
+        { "name": "Acute Kidney Injury", "tier": "A", "notes": "KDIGO staging, pre-renal vs ATN vs post-renal, urgent dialysis indications (AEIOU)" },
+        { "name": "Chronic Kidney Disease & Complications", "tier": "A", "notes": "eGFR staging, anemia, CKD-MBD, SGLT2i/ACEi renoprotection" },
+        { "name": "Nephrotic & Nephritic Syndromes", "tier": "A", "notes": "Biopsy indications, PSGN, RPGN, lupus nephritis classes" },
+        { "name": "Electrolyte & Acid-Base Disorders", "tier": "A", "notes": "Hyperkalemia ECG & emergency Rx, hyponatremia correction limits, Winter's formula, anion gap" },
+        { "name": "Urinary Tract Infection & Pyelonephritis", "tier": "B", "notes": "Complicated vs uncomplicated, emphysematous pyelonephritis" },
+        { "name": "Nephrolithiasis & Obstructive Uropathy", "tier": "C", "notes": "Acute stone management, post-obstructive diuresis" }
+      ]
+    },
+    {
+      "name": "Endocrine",
+      "order": 5,
+      "topics": [
+        { "name": "Diabetes Mellitus & Chronic Complications", "tier": "A", "notes": "Diagnostic thresholds, insulin regimens, microvascular & macrovascular targets" },
+        { "name": "DKA & Hyperosmolar Hyperglycemic State", "tier": "A", "notes": "Fluid resuscitation, K+ thresholds before insulin, anion gap closure" },
+        { "name": "Thyroid Disorders (Hyper, Hypo, Storm, Myxedema)", "tier": "A", "notes": "Graves vs thyroiditis, thyroid storm Burch-Wartofsky score" },
+        { "name": "Adrenal Disorders (Addison's, Crisis, Cushing's)", "tier": "B", "notes": "Adrenal crisis hydrocortisone, overnight dexamethasone suppression" },
+        { "name": "Calcium & Parathyroid Disorders", "tier": "B", "notes": "Hypercalcemia emergency management, PTH-mediated vs non-PTH" },
+        { "name": "Pituitary Disorders & Pheochromocytoma", "tier": "C", "notes": "Prolactinoma, acromegaly, alpha before beta blockade" }
+      ]
+    },
+    {
+      "name": "Hematology & Oncology",
+      "order": 6,
+      "topics": [
+        { "name": "Approach to Anemia (Iron, Megaloblastic, ACD)", "tier": "A", "notes": "MCV classification, peripheral smear clues, B12 vs folate neuro signs" },
+        { "name": "Hemolytic Anemias & Sickle Cell Disease", "tier": "A", "notes": "Vaso-occlusive crisis, acute chest syndrome, AIHA vs G6PD" },
+        { "name": "Acute & Chronic Leukemias", "tier": "B", "notes": "AML/APL ATRA emergency, ALL, CML Philadelphia chromosome, CLL" },
+        { "name": "Lymphomas & Multiple Myeloma", "tier": "B", "notes": "Hodgkin vs NHL, Ann Arbor, CRAB criteria, tumor lysis syndrome" },
+        { "name": "Bleeding & Coagulation Disorders (ITP, DIC, VTE)", "tier": "A", "notes": "ITP first-line Rx, DIC labs, HIT 4T score, warfarin reversal" },
+        { "name": "Transfusion Medicine & Reactions", "tier": "C", "notes": "TRALI vs TACO, acute hemolytic reaction, massive transfusion" }
+      ]
+    },
+    {
+      "name": "Rheumatology & Immunology",
+      "order": 7,
+      "topics": [
+        { "name": "Systemic Lupus Erythematosus", "tier": "A", "notes": "ACR/EULAR criteria, autoantibody profiles, lupus nephritis & APS" },
+        { "name": "Rheumatoid Arthritis", "tier": "A", "notes": "Extra-articular manifestations, DMARDs, MTX toxicity monitoring" },
+        { "name": "Crystal Arthropathies & Septic Arthritis", "tier": "A", "notes": "Synovial fluid analysis, gout vs pseudogout vs septic joint emergency" },
+        { "name": "Systemic Vasculitides", "tier": "B", "notes": "Large/medium/small vessel, ANCA patterns, giant cell arteritis emergency" },
+        { "name": "Spondyloarthropathies & Systemic Sclerosis", "tier": "C", "notes": "Ankylosing spondylitis, reactive arthritis, scleroderma renal crisis" }
+      ]
+    },
+    {
+      "name": "Infectious Disease",
+      "order": 8,
+      "topics": [
+        { "name": "HIV & Opportunistic Infections", "tier": "A", "notes": "ART regimens, CD4 thresholds, PCP, cryptococcal meningitis, toxoplasmosis, IRIS" },
+        { "name": "Malaria (Uncomplicated & Severe)", "tier": "A", "notes": "IV artesunate dosing, severe malaria criteria, hypoglycemia/blackwater fever" },
+        { "name": "Sepsis & Septic Shock", "tier": "A", "notes": "Surviving Sepsis hour-1 bundle, vasopressors, source control" },
+        { "name": "Bacterial, Viral & Tuberculous Meningitis", "tier": "A", "notes": "LP contraindications, CSF profiles, empiric dexamethasone + antibiotics" },
+        { "name": "Fever of Unknown Origin & Typhoid", "tier": "B", "notes": "Structured FUO workup, enteric fever complications, brucellosis" },
+        { "name": "Visceral Leishmaniasis & Tropical Infections", "tier": "B", "notes": "Kala-azar diagnosis/Rx, schistosomiasis portal hypertension, rabies PEP" },
+        { "name": "Antimicrobial Stewardship & Tetanus", "tier": "C", "notes": "Tetanus grading & spasm control, antibiotic spectrum & renal dosing" }
+      ]
+    },
+    {
+      "name": "Neurology",
+      "order": 9,
+      "topics": [
+        { "name": "Acute Ischemic & Hemorrhagic Stroke", "tier": "A", "notes": "NIHSS, CT head differentiation, thrombolysis window, BP targets, secondary prevention" },
+        { "name": "Epilepsy & Status Epilepticus", "tier": "A", "notes": "Stepwise status protocol, AED selection & teratogenicity, eclampsia differentiation" },
+        { "name": "Peripheral Neuropathy & Guillain-Barre Syndrome", "tier": "A", "notes": "AIDP vs CIDP, CSF albuminocytologic dissociation, FVC monitoring, IVIG/PLEX" },
+        { "name": "Headache & Raised Intracranial Pressure", "tier": "B", "notes": "SAH red flags, migraine vs cluster vs IIH, cerebral venous sinus thrombosis" },
+        { "name": "Myasthenia Gravis & Spinal Cord Compression", "tier": "B", "notes": "Myasthenic vs cholinergic crisis, cauda equina / cord compression emergency" },
+        { "name": "Parkinson's Disease & Dementia", "tier": "C", "notes": "Parkinsonism DDx, levodopa motor fluctuations, reversible dementia workup" }
+      ]
+    }
+  ]
+}
